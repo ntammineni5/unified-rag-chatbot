@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(poetry install:*)",
+      "Bash(uv:*)",
+      "Bash(docker --version:*)",
+      "Bash(docker-compose:*)",
+      "Bash(cat:*)",
+      "Bash(make help:*)",
+      "Bash(make docker-up:*)",
+      "Bash(npm install)",
+      "Bash(make docker-rebuild:*)",
+      "Bash(pip3 --version:*)",
+      "Bash(poetry --version:*)",
+      "Bash(curl:*)",
+      "Bash(python3 -)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.14/bin/pip3 install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(poetry env info:*)",
+      "Bash(brew:*)",
+      "Bash(poetry env use:*)",
+      "Bash(poetry cache clear:*)",
+      "Bash(poetry add:*)",
+      "Bash(poetry env remove:*)",
+      "Bash(poetry run python:*)",
+      "Bash(poetry run pytest:*)",
+      "Bash(make docker-down:*)",
+      "Bash(python3:*)",
+      "Bash(docker ps:*)",
+      "Bash(docker logs:*)",
+      "Bash(ls:*)",
+      "Bash(docker restart:*)"
+    ]
+  }
+}
